@@ -13,6 +13,7 @@ const StateA = () => {
   }
   return (
   <div>
+    
       <div className="w-40 m-10 p-5 bg-amber-300 py-4">count {Count} </div>
      <div className="py-4 px-10"> <button
         onClick={increment}
